@@ -51,3 +51,7 @@ Further reading on 16 colours for every pixel: https://retrogamecoders.com/c64-u
 To everyone who ever typed RUN: a very merry Christmas. Keep something in the attic.
 
 #Commodore64 #C64Ultimate #Demoscene #Christmas #RetroComputing
+
+# NOTE:
+
+After running the Demo, make sure to manually restart/reset your C64 Ultimate as the palette swapping technique can render the system menu unusable.
