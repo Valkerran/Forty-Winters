@@ -1,0 +1,384 @@
+1
+00:00:00,399 --> 00:00:06,384
+[Wind. A music box plays “Silent Night”]
+
+2
+00:00:07,980 --> 00:00:10,693
+FORTY WINTERS
+
+3
+00:00:10,773 --> 00:00:15,960
+A Christmas story for
+the Commodore 64 Ultimate
+
+4
+00:00:17,237 --> 00:00:18,953
+[A flute takes up the melody]
+
+5
+00:00:19,033 --> 00:00:23,821
+Christmas Eve, 1986.
+
+6
+00:00:25,018 --> 00:00:30,205
+Snow had been falling since noon.
+
+7
+00:00:30,404 --> 00:00:34,354
+[Soft bells shimmer underneath]
+
+8
+00:00:35,192 --> 00:00:43,691
+And behind one yellow window,
+a child could not sleep.
+
+9
+00:00:43,811 --> 00:00:45,088
+[A choir hums softly]
+
+10
+00:00:45,167 --> 00:00:50,554
+Something was going to happen.
+
+11
+00:00:51,711 --> 00:00:53,826
+[Crackling fire, sleigh bells]
+
+12
+00:00:53,906 --> 00:00:59,292
+In the morning nobody else was up yet.
+
+13
+00:00:59,372 --> 00:01:04,400
+[“Deck the Halls” on flute and glockenspiel,
+over plucked strings]
+
+14
+00:01:04,479 --> 00:01:09,666
+Under the tree: a box.
+
+15
+00:01:09,906 --> 00:01:14,614
+[The tune repeats, fuller,
+in two-part harmony]
+
+16
+00:01:14,854 --> 00:01:20,240
+It was heavier than it looked.
+
+17
+00:01:20,519 --> 00:01:24,789
+[Harp and flute dance on]
+
+18
+00:01:26,465 --> 00:01:29,896
+Inside the box: a whole universe.
+[Glowing chords and a wordless choir]
+
+19
+00:01:30,495 --> 00:01:31,931
+[A television clicks on]
+
+20
+00:01:32,011 --> 00:01:33,447
+It said READY.
+
+21
+00:01:33,567 --> 00:01:34,844
+And so was the child.
+
+22
+00:01:34,963 --> 00:01:36,240
+[“Jingle Bells” on one SID chip]
+
+23
+00:01:36,320 --> 00:01:37,976
+LOAD"DREAMS",8,1
+[“Jingle Bells” on one SID chip]
+
+24
+00:01:38,056 --> 00:01:39,213
+SEARCHING FOR DREAMS
+LOADING
+
+25
+00:01:39,293 --> 00:01:41,028
+READY.
+RUN
+
+26
+00:01:41,108 --> 00:01:42,664
+[The music rises to a drum roll]
+
+27
+00:01:42,784 --> 00:01:46,694
+[The full band bursts in:
+“Jingle Bells” with drums and bass]
+
+28
+00:01:46,774 --> 00:01:53,158
+It held more colours
+than anyone had counted,
+
+29
+00:01:55,552 --> 00:02:01,936
+and music made of nothing but electricity,
+
+30
+00:02:02,016 --> 00:02:04,251
+[Choir and glockenspiel join in]
+
+31
+00:02:04,330 --> 00:02:10,315
+and it answered, whatever you asked.
+
+32
+00:02:10,395 --> 00:02:12,630
+[The verse of “Jingle Bells” follows]
+
+33
+00:02:12,709 --> 00:02:19,293
+That winter lasted a hundred years.
+
+34
+00:02:21,687 --> 00:02:24,680
+Years fell like snow.
+
+35
+00:02:24,879 --> 00:02:30,226
+[“Auld Lang Syne” on piano and flute]
+
+36
+00:02:40,839 --> 00:02:46,226
+[The melody climbs higher as
+the accompaniment thins out]
+
+37
+00:02:52,690 --> 00:02:55,124
+Children grow. Boxes go up to the attic.
+
+38
+00:02:55,204 --> 00:03:01,388
+Children grow. Boxes go up to the attic.
+[A music box finishes the tune]
+
+39
+00:03:01,787 --> 00:03:05,498
+[Cold wind. A lonely music box]
+
+40
+00:03:05,578 --> 00:03:11,363
+And in the dark, it waited.
+
+41
+00:03:11,443 --> 00:03:14,476
+[“Silent Night”, slow and in a minor key]
+
+42
+00:03:14,555 --> 00:03:20,141
+Forty winters.
+
+43
+00:03:23,533 --> 00:03:25,249
+[A shimmer as a star falls]
+
+44
+00:03:25,329 --> 00:03:31,114
+Machines that are loved
+do not sleep. They dream.
+
+45
+00:03:31,713 --> 00:03:33,827
+[“Carol of the Bells” begins]
+
+46
+00:03:33,907 --> 00:03:40,092
+It dreamed of snow it had never seen,
+
+47
+00:03:40,331 --> 00:03:42,805
+[A deep melody descends beneath the bells]
+
+48
+00:03:42,885 --> 00:03:49,668
+of bells, and of villages
+keeping their lamps lit,
+
+49
+00:03:49,748 --> 00:03:52,581
+[Drums and sleigh bells pick up the pace]
+
+50
+00:03:52,660 --> 00:04:00,042
+and of someone coming
+a very long way to find it.
+
+51
+00:04:00,122 --> 00:04:05,788
+[The tune climbs higher,
+driven on by strings and drums]
+
+52
+00:04:06,825 --> 00:04:14,805
+Every line it had ever been taught,
+it still knew by heart.
+
+53
+00:04:14,885 --> 00:04:19,514
+[Full band and choir at their loudest]
+
+54
+00:04:19,593 --> 00:04:27,574
+All it needed was somebody to press a key.
+
+55
+00:04:27,733 --> 00:04:31,923
+[The bell melody one
+last time, fading away]
+
+56
+00:04:32,042 --> 00:04:33,758
+[“Silent Night” on piano and flute]
+
+57
+00:04:33,838 --> 00:04:38,227
+Christmas Eve, 2026.
+
+58
+00:04:40,023 --> 00:04:45,210
+Feet on the stairs. A line of light.
+
+59
+00:04:45,289 --> 00:04:47,125
+[A warm choir joins in]
+
+60
+00:04:47,205 --> 00:04:50,596
+“What’s this?”
+
+61
+00:04:51,394 --> 00:04:58,177
+“That,” said the one who had never
+quite forgotten, “is a friend of mine.”
+
+62
+00:04:58,257 --> 00:04:59,893
+[A music box joins the choir]
+
+63
+00:04:59,973 --> 00:05:04,960
+There was still a television.
+
+64
+00:05:06,995 --> 00:05:08,432
+“Does it still work?”
+
+65
+00:05:08,591 --> 00:05:11,305
+It said READY.
+
+66
+00:05:11,384 --> 00:05:12,741
+[One SID chip pulses softly]
+
+67
+00:05:12,821 --> 00:05:17,928
+10 PRINT "MERRY CHRISTMAS 2026 ";
+
+68
+00:05:18,008 --> 00:05:20,462
+20 GOTO 10
+
+69
+00:05:20,542 --> 00:05:22,118
+RUN
+
+70
+00:05:22,237 --> 00:05:25,270
+MERRY CHRISTMAS 2026
+MERRY CHRISTMAS 2026 …
+
+71
+00:05:25,390 --> 00:05:30,337
+[The band returns
+and builds to a drum roll]
+
+72
+00:05:30,457 --> 00:05:32,971
+[“Joy to the World”:
+full band, choir and bells]
+
+73
+00:05:33,050 --> 00:05:39,175
+To everyone who ever typed RUN,
+[Fireworks whistle and burst]
+
+74
+00:05:39,454 --> 00:05:45,579
+to those who carried a computer
+home through the snow,
+
+75
+00:05:45,859 --> 00:05:51,983
+to those who typed in
+listings until bedtime,
+
+76
+00:05:52,263 --> 00:05:58,387
+to those who put the box away with care,
+
+77
+00:05:58,667 --> 00:06:04,791
+and to those who went back up for it:
+
+78
+00:06:05,071 --> 00:06:08,682
+a very merry Christmas.
+
+79
+00:06:08,761 --> 00:06:11,195
+a very merry Christmas.
+[“We Wish You a Merry Christmas”]
+
+80
+00:06:11,475 --> 00:06:17,599
+Eight SIDs, twenty-four voices,
+seven channels of samples,
+
+81
+00:06:17,879 --> 00:06:24,004
+sixteen colours, chosen
+again fifty times a second,
+
+82
+00:06:24,283 --> 00:06:30,408
+and one 6502, a little
+faster than you remember.
+
+83
+00:06:30,687 --> 00:06:36,812
+Carols by Gruber, Leontovych, Pierpont,
+Mason, and that great composer, Traditional.
+
+84
+00:06:37,091 --> 00:06:43,216
+Made with Claude, for Christmas 2026.
+[The last verse, one tone higher]
+
+85
+00:06:43,495 --> 00:06:49,620
+Keep something in the attic.
+
+86
+00:06:49,700 --> 00:06:52,493
+[The final chord fades away]
+
+87
+00:06:52,652 --> 00:06:57,241
+[A music box plays the first
+notes of “Silent Night”]
+
+88
+00:06:57,360 --> 00:07:01,829
+READY.
+

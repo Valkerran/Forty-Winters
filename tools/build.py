@@ -21,6 +21,7 @@ cream = np.array([250, 240, 214.])
 capa = np.zeros(N)                                         # how bright the caption is
 capc = np.tile(cream, (N, 1))
 BLANK = np.zeros((32, 320), np.uint8)
+SAID = []                                                  # every text and when: (first frame, last frame, kind, text), for tools/subtitles.py
 
 
 def ease(x):
@@ -40,6 +41,7 @@ def window(f0, f1, a=24, b=24):
 def say(text, f0, f1, a=22, b=22, col=None, half=False):
     """A caption from f0 to f1, fades included. half: over a part with double-height rows,
     where odd lines sit one pixel further right."""
+    SAID.append((f0, f1, "story", text))
     c = caption(text)
     if half:
         c = c.copy(); c[1::2] = np.roll(c[1::2], -1, 1)
@@ -284,7 +286,7 @@ def cells(f, img, col, n, row, cursor=None, fg=0):
 
 def typing(img, col, row, text, f, step, fg, bg, seed=0):
     """Types with key clicks; returns the frame after it. The cursor goes along."""
-    r = np.random.default_rng(seed + row * 41)
+    r = np.random.default_rng(seed + row * 41); start = f
     for i, c in enumerate(text):
         basic.put(img, col + i, row, c, fg, bg)
         cells(f, img, col + i, 2, row, col + i + 1, fg)
@@ -293,10 +295,12 @@ def typing(img, col, row, text, f, step, fg, bg, seed=0):
     if col + len(text) < 40:
         cells(f, img, col + len(text), 1, row)
     p.play("key", f, None, .55, .15, prio=1)
+    SAID.append((start, f, "typed", text))
     return f + 2
 
 
 def line(img, col, row, text, f, fg, bg, cursor=True):
+    SAID.append((f, f, "screen", text))
     basic.put(img, col, row, text, fg, bg)
     cells(f, img, col, len(text), row)
     if cursor:
