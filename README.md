@@ -54,4 +54,6 @@ To everyone who ever typed RUN: a very merry Christmas. Keep something in the at
 
 # NOTE:
 
-After running the Demo, make sure to manually restart/reset your C64 Ultimate as the palette swapping technique can render the system menu unusable.
+To quit the demo at any time, hold **RUN/STOP** and press **RESTORE** (RUN/STOP + Q does the same). The music stops, your own palette comes back and you are returned to BASIC.
+
+Quit the demo before you open the C64 Ultimate's menu. The menu is drawn in the same 16 colours as the demo, so the palette swapping can make it unreadable. If you are already in the menu, leave it, quit the demo and open it again.
