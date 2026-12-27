@@ -33,6 +33,20 @@ The machine loads forty-winters.cfg by itself, because it has the
 same name as the program. You need not set anything by hand.
 
 
+QUITTING, AND USING THE MENU
+----------------------------------------------------------------------
+
+Hold RUN/STOP and press RESTORE, at any time. RUN/STOP and Q do the
+same. The music stops, the colours are again what they were before the
+show, and BASIC is back.
+
+Do this before you open the Ultimate's menu. The menu is drawn in the
+same 16 colours as the show, and most scenes make it unreadable. If
+you are in it already: leave the menu, quit the show, open it again.
+
+To see the show again, run forty-winters.prg again.
+
+
 IF IT DOES NOT START
 ----------------------------------------------------------------------
 
@@ -82,6 +96,10 @@ SIDs are and how loud, and the case lights. Everything else stays as
 it is. Nothing is written to flash memory: switch the machine off and
 on and your own settings are back. If the menu asks whether to save
 the changed settings, answer No.
+
+Quitting the show puts the colours back, but not the settings. The
+lights on the case stay a plain white until you switch the machine
+off and on.
 
 The lights under the keys are left alone on purpose.
 
