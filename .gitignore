@@ -1,0 +1,16 @@
+# made by the build (tools/build.py, art/*.py in Blender, the emulator)
+/build/
+__pycache__/
+
+# the build's own copy of the release; the published files are directly in release/
+/release/forty-winters/
+
+# recordings and videos: too big for here
+/capture/
+*.mkv
+*.mp4
+*.wav
+
+# notes and other people's documents
+/release/YouTube Details.txt
+*.pdf
